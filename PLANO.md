@@ -1,7 +1,7 @@
 # PLANO — vla-v72 "VLA: robôs que veem, entendem e agem" (19/10/2026)
 
-Formato ARCKHÉ Learning v7.2 · 8 aulas · PT (EN/ES depois, pela sessêo principal) · substitui https://linnoff88-dev.github.io/arckhe-/ (repo `~/projetos/vla`, intocado).
-Fontes de fato: `~/projetos/wifi/longrun/2026-10-19-vla-v72/PESQUISA-MODELOS.md` e `PESQUISA-ECOSSISTEMA.md` (só [FATO]; [2ª]/[incerto] com ressalva) + docs oficiais abaixo.
+Formato ARCKHÉ Learning v7.2 · 8 aulas · PT (EN/ES depois, pela sessêo principal) · substitui https://linnoff88-dev.github.io/arckhe-vla-v72/arckhe-/ (repo `~/projetos/vla`, intocado).
+Fontes de fato: `~/projetos/wifi/longrun/2026-10-19-arckhe-vla-v72/PESQUISA-MODELOS.md` e `PESQUISA-ECOSSISTEMA.md` (só [FATO]; [2ª]/[incerto] com ressalva) + docs oficiais abaixo.
 
 ## Aulas
 
