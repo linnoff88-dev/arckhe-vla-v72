@@ -1,27 +1,31 @@
-[![arckhe-vla-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-vla-v72/)
-
 # arckhe-vla-v72 — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-vla-v72](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-vla-v72/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-vla-v72/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-vla-v72/](https://linnoff88-dev.github.io/arckhe-vla-v72/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `assets/` | Conteúdo publicado |
-| `aulas/` | Conteúdo publicado |
-| `conteudo/` | Conteúdo publicado |
-| `en/` | Conteúdo publicado |
-| `es/` | Conteúdo publicado |
-| `i18n/` | Conteúdo publicado |
+- `CLAUDE.md`
+- `PLANO.md`
+- `assets`
+- `aulas`
+- `conteudo`
+- `en`
+- `es`
+- `gerar.py`
+- `i18n`
+- `index.html`
+- `validar.py`
 
-## Navegação
+## Na mesma família (N11)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-vla-v72/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-vla-v72)
+Outros projetos do núcleo **N11** — Robótica e IA embarcada (MOSTRATEC, gêmeos, hardware aberto):
+
+- [monitoramento-de-video](https://linnoff88-dev.github.io/arckhe-monitoramento-de-video/guia/)
+- [robo-que-conversa](https://linnoff88-dev.github.io/arckhe-robo-que-conversa/guia/)
+- [robot](https://linnoff88-dev.github.io/arckhe-robot/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-vla-v72](https://github.com/linnoff88-dev/arckhe-vla-v72)
+ARCKHÉ AI · [arckhe-vla-v72](https://github.com/linnoff88-dev/arckhe-vla-v72)
